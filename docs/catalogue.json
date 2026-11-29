@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-11-28T10:38:21.352Z",
+  "generatedAt": "2026-11-29T08:21:14.631Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-11-28",
-    "end": "2027-05-30"
+    "start": "2026-11-29",
+    "end": "2027-05-31"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -315,7 +315,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.411Z",
+      "utc": "2027-01-03T17:56:03.412Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
