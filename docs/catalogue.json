@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-11-30T11:54:52.198Z",
+  "generatedAt": "2026-12-01T18:23:45.576Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,105 +8,24 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-11-30",
-    "end": "2027-06-01"
+    "start": "2026-12-01",
+    "end": "2027-06-02"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
   "notice": "Éphémérides calculées et phases/saisons vérifiées par API USNO. Visibilité et rapprochements indicatifs depuis Les Herbiers. Essaims : périodes habituelles uniquement, pics non recalculés. Occultations d’astéroïdes, comètes et transitoires non couverts automatiquement. Les données rédigées à la main du site sont fusionnées côté navigateur.",
   "sources": {
-    "phases": "USNO + Astronomy Engine (secours)",
-    "saisons": "USNO + Astronomy Engine (secours)",
+    "phases": "USNO",
+    "saisons": "USNO",
     "planetaires": "Astronomy Engine",
     "meteores": "Périodes usuelles à confirmer IMO"
   },
-  "warnings": [
-    "USNO phases 2026: fetch failed",
-    "USNO saisons 2026: fetch failed",
-    "USNO phases 2027: fetch failed",
-    "USNO saisons 2027: fetch failed"
-  ],
+  "warnings": [],
   "events": [
     {
-      "id": "auto-moon-Jupiter-202611300824",
-      "date": "2026-11-30",
-      "utc": "2026-11-30T08:24:58.776Z",
-      "precision": "minute",
-      "kind": "lune-jupiter",
-      "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
-      },
-      "title": "Rapprochement Lune – Jupiter",
-      "type": "conjonction",
-      "priority": "interessant",
-      "visibility": "variable",
-      "period": "Autour de la date : chercher une fenêtre nocturne avec horizon dégagé.",
-      "material": "Œil nu / jumelles, selon la planète",
-      "description": "La Lune passe à environ 1,1° de Jupiter dans le ciel (séparation géocentrique minimale). L’instant exact n’est pas nécessairement observable depuis Les Herbiers.",
-      "advice": "Vérifier la hauteur des objets, la météo et leur distance au Soleil ; ne jamais pointer d’instrument vers le Soleil.",
-      "observation": {
-        "atInstant": [
-          {
-            "label": "Jupiter",
-            "altitude": 39.6,
-            "azimuth": 243.6
-          },
-          {
-            "label": "Lune",
-            "altitude": 37.8,
-            "azimuth": 243.3
-          }
-        ],
-        "daylightAtInstant": true,
-        "bestNightUTC": "2026-12-01T06:00:00.000Z",
-        "bestNightMinAlt": 49.5,
-        "bestNightNextDay": true,
-        "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
-      }
-    },
-    {
-      "id": "auto-moon-Mars-202611301655",
-      "date": "2026-11-30",
-      "utc": "2026-11-30T16:55:00.550Z",
-      "precision": "minute",
-      "kind": "lune-mars",
-      "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
-      },
-      "title": "Rapprochement Lune – Mars",
-      "type": "conjonction",
-      "priority": "interessant",
-      "visibility": "variable",
-      "period": "Autour de la date : chercher une fenêtre nocturne avec horizon dégagé.",
-      "material": "Œil nu / jumelles, selon la planète",
-      "description": "La Lune passe à environ 3,0° de Mars dans le ciel (séparation géocentrique minimale). L’instant exact n’est pas nécessairement observable depuis Les Herbiers.",
-      "advice": "Vérifier la hauteur des objets, la météo et leur distance au Soleil ; ne jamais pointer d’instrument vers le Soleil.",
-      "observation": {
-        "atInstant": [
-          {
-            "label": "Mars",
-            "altitude": -28.7,
-            "azimuth": 346.2
-          },
-          {
-            "label": "Lune",
-            "altitude": -32.4,
-            "azimuth": 347.2
-          }
-        ],
-        "daylightAtInstant": false,
-        "bestNightUTC": "2026-12-01T06:00:00.000Z",
-        "bestNightMinAlt": 49.5,
-        "bestNightNextDay": true,
-        "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
-      }
-    },
-    {
-      "id": "auto-moon-dernier-202612010609",
+      "id": "auto-moon-dernier-202612010608",
       "date": "2026-12-01",
-      "utc": "2026-12-01T06:09:00.000Z",
+      "utc": "2026-12-01T06:08:00.000Z",
       "precision": "minute",
       "kind": "dernier",
       "title": "Dernier quartier",
@@ -118,8 +37,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -137,8 +56,8 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -161,9 +80,9 @@
       }
     },
     {
-      "id": "auto-moon-premier-202612170543",
+      "id": "auto-moon-premier-202612170542",
       "date": "2026-12-17",
-      "utc": "2026-12-17T05:43:00.000Z",
+      "utc": "2026-12-17T05:42:00.000Z",
       "precision": "minute",
       "kind": "premier",
       "title": "Premier quartier",
@@ -175,8 +94,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -194,8 +113,8 @@
       "description": "Repère saisonnier précis : changement astronomique de saison dans l’hémisphère Nord.",
       "advice": "Observer l’évolution des heures de lever et de coucher du Soleil.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -232,8 +151,8 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -275,9 +194,9 @@
       }
     },
     {
-      "id": "auto-moon-dernier-202612301900",
+      "id": "auto-moon-dernier-202612301859",
       "date": "2026-12-30",
-      "utc": "2026-12-30T19:00:00.000Z",
+      "utc": "2026-12-30T18:59:00.000Z",
       "precision": "minute",
       "kind": "dernier",
       "title": "Dernier quartier",
@@ -289,8 +208,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -315,7 +234,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.408Z",
+      "utc": "2027-01-03T17:56:03.407Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
@@ -346,9 +265,9 @@
       }
     },
     {
-      "id": "auto-moon-nouvelle-202701072025",
+      "id": "auto-moon-nouvelle-202701072024",
       "date": "2027-01-07",
-      "utc": "2027-01-07T20:25:00.000Z",
+      "utc": "2027-01-07T20:24:00.000Z",
       "precision": "minute",
       "kind": "nouvelle",
       "title": "Nouvelle Lune",
@@ -360,8 +279,8 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -403,9 +322,9 @@
       }
     },
     {
-      "id": "auto-moon-premier-202701152035",
+      "id": "auto-moon-premier-202701152034",
       "date": "2027-01-15",
-      "utc": "2027-01-15T20:35:00.000Z",
+      "utc": "2027-01-15T20:34:00.000Z",
       "precision": "minute",
       "kind": "premier",
       "title": "Premier quartier",
@@ -417,8 +336,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -436,8 +355,8 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -479,9 +398,9 @@
       }
     },
     {
-      "id": "auto-moon-dernier-202701291056",
+      "id": "auto-moon-dernier-202701291055",
       "date": "2027-01-29",
-      "utc": "2027-01-29T10:56:00.000Z",
+      "utc": "2027-01-29T10:55:00.000Z",
       "precision": "minute",
       "kind": "dernier",
       "title": "Dernier quartier",
@@ -493,8 +412,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -545,8 +464,8 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -621,9 +540,9 @@
       }
     },
     {
-      "id": "auto-moon-premier-202702140759",
+      "id": "auto-moon-premier-202702140758",
       "date": "2027-02-14",
-      "utc": "2027-02-14T07:59:00.000Z",
+      "utc": "2027-02-14T07:58:00.000Z",
       "precision": "minute",
       "kind": "premier",
       "title": "Premier quartier",
@@ -635,8 +554,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -744,9 +663,9 @@
       }
     },
     {
-      "id": "auto-moon-pleine-202702202324",
+      "id": "auto-moon-pleine-202702202323",
       "date": "2027-02-21",
-      "utc": "2027-02-20T23:24:00.000Z",
+      "utc": "2027-02-20T23:23:00.000Z",
       "precision": "minute",
       "kind": "pleine",
       "title": "Pleine Lune",
@@ -758,14 +677,14 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
-      "id": "auto-moon-dernier-202702280517",
+      "id": "auto-moon-dernier-202702280516",
       "date": "2027-02-28",
-      "utc": "2027-02-28T05:17:00.000Z",
+      "utc": "2027-02-28T05:16:00.000Z",
       "precision": "minute",
       "kind": "dernier",
       "title": "Dernier quartier",
@@ -777,8 +696,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -858,9 +777,9 @@
       }
     },
     {
-      "id": "auto-moon-nouvelle-202703080930",
+      "id": "auto-moon-nouvelle-202703080929",
       "date": "2027-03-08",
-      "utc": "2027-03-08T09:30:00.000Z",
+      "utc": "2027-03-08T09:29:00.000Z",
       "precision": "minute",
       "kind": "nouvelle",
       "title": "Nouvelle Lune",
@@ -872,8 +791,8 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -891,8 +810,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1005,9 +924,9 @@
       }
     },
     {
-      "id": "auto-season-equinoxe-printemps-202703202024",
+      "id": "auto-season-equinoxe-printemps-202703202025",
       "date": "2027-03-20",
-      "utc": "2027-03-20T20:24:00.000Z",
+      "utc": "2027-03-20T20:25:00.000Z",
       "precision": "minute",
       "kind": "equinoxe-printemps",
       "title": "Équinoxe de printemps",
@@ -1019,8 +938,8 @@
       "description": "Repère saisonnier précis : changement astronomique de saison dans l’hémisphère Nord.",
       "advice": "Observer l’évolution des heures de lever et de coucher du Soleil.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1038,8 +957,8 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1057,8 +976,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1114,14 +1033,14 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
-      "id": "auto-moon-premier-202704132257",
+      "id": "auto-moon-premier-202704132256",
       "date": "2027-04-14",
-      "utc": "2027-04-13T22:57:00.000Z",
+      "utc": "2027-04-13T22:56:00.000Z",
       "precision": "minute",
       "kind": "premier",
       "title": "Premier quartier",
@@ -1133,8 +1052,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1266,8 +1185,8 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1304,8 +1223,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1328,9 +1247,9 @@
       }
     },
     {
-      "id": "auto-moon-nouvelle-202705061059",
+      "id": "auto-moon-nouvelle-202705061058",
       "date": "2027-05-06",
-      "utc": "2027-05-06T10:59:00.000Z",
+      "utc": "2027-05-06T10:58:00.000Z",
       "precision": "minute",
       "kind": "nouvelle",
       "title": "Nouvelle Lune",
@@ -1342,8 +1261,8 @@
       "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1437,8 +1356,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1494,8 +1413,8 @@
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     },
     {
@@ -1546,8 +1465,8 @@
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     }
   ]
