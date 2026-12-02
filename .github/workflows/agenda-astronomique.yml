@@ -1,9 +1,12 @@
-
 name: Agenda Astro — actualisation quotidienne
 
 on:
   schedule:
-    - cron: '23 3 * * *'  # 03 h 23, heure de Paris
+    # Calcul principal : heure locale de Paris, été comme hiver.
+    - cron: '23 3 * * *'
+      timezone: 'Europe/Paris'
+    # Deuxième chance si le calcul du jour n'a pas été publié.
+    - cron: '47 14 * * *'
       timezone: 'Europe/Paris'
   workflow_dispatch:
   push:
@@ -22,6 +25,8 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v4
@@ -33,16 +38,52 @@ jobs:
         with:
           node-version: '22'
 
+      - name: Vérifier si le catalogue a déjà été mis à jour aujourd'hui
+        id: check
+        shell: bash
+        run: |
+          node --input-type=module <<'JS'
+          import {readFileSync, appendFileSync} from 'node:fs';
+
+          const parisDate = d => new Intl.DateTimeFormat('sv-SE', {
+            timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit'
+          }).format(d);
+          let alreadyFresh = false;
+          try {
+            const feed = JSON.parse(readFileSync('docs/catalogue.json', 'utf8'));
+            const generatedAt = new Date(feed.generatedAt);
+            alreadyFresh = Number.isFinite(generatedAt.getTime()) &&
+              generatedAt <= new Date() &&
+              parisDate(generatedAt) === parisDate(new Date()) &&
+              feed.automationActive === true &&
+              Array.isArray(feed.events) && feed.events.length > 0;
+          } catch (error) {
+            console.log('Catalogue absent ou non lisible : nouveau calcul nécessaire.');
+          }
+
+          // Le contrôle anti-redondance ne concerne que les déclenchements horaires.
+          // Les lancements manuels et les changements de scripts gardent leur fonctionnement.
+          const shouldRun = process.env.GITHUB_EVENT_NAME !== 'schedule' || !alreadyFresh;
+          appendFileSync(process.env.GITHUB_OUTPUT, `should_run=${shouldRun}\n`);
+          console.log(shouldRun
+            ? 'Calcul et publication nécessaires.'
+            : 'Catalogue du jour déjà présent : aucune régénération ni publication.');
+          JS
+
       - name: Installer le calcul d'éphémérides
+        if: steps.check.outputs.should_run == 'true'
         run: npm install --no-audit --no-fund
 
       - name: Calculer les 183 prochains jours
+        if: steps.check.outputs.should_run == 'true'
         run: npm run generate
 
       - name: Vérifier le catalogue généré
+        if: steps.check.outputs.should_run == 'true'
         run: test -s docs/catalogue.json
 
       - name: Archiver la version du jour
+        if: steps.check.outputs.should_run == 'true'
         shell: bash
         run: |
           set -euo pipefail
@@ -59,9 +100,11 @@ jobs:
           fi
 
       - name: Configurer GitHub Pages
+        if: steps.check.outputs.should_run == 'true'
         uses: actions/configure-pages@v5
 
       - name: Déposer l'archive GitHub Pages
+        if: steps.check.outputs.should_run == 'true'
         uses: actions/upload-pages-artifact@v4
         with:
           path: docs
@@ -69,6 +112,7 @@ jobs:
   deploy:
     name: Publier le catalogue public
     needs: agenda
+    if: needs.agenda.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
