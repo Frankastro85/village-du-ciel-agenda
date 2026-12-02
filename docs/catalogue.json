@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-01T19:36:06.041Z",
+  "generatedAt": "2026-12-02T19:22:37.775Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-01",
-    "end": "2027-06-02"
+    "start": "2026-12-02",
+    "end": "2027-06-03"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -22,25 +22,6 @@
   },
   "warnings": [],
   "events": [
-    {
-      "id": "auto-moon-dernier-202612010608",
-      "date": "2026-12-01",
-      "utc": "2026-12-01T06:08:00.000Z",
-      "precision": "minute",
-      "kind": "dernier",
-      "title": "Dernier quartier",
-      "type": "lune",
-      "priority": "interessant",
-      "visibility": "visible",
-      "period": "Instant exact de la phase, affiché en heure française.",
-      "material": "Œil nu / télescope selon objectif",
-      "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
-      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
-      "source": {
-        "name": "US Naval Observatory — API officielle",
-        "url": "https://aa.usno.navy.mil/data/api"
-      }
-    },
     {
       "id": "auto-moon-nouvelle-202612090052",
       "date": "2026-12-09",
