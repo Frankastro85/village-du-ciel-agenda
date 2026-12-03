@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-02T19:22:37.775Z",
+  "generatedAt": "2026-12-03T00:43:22.423Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-02",
-    "end": "2027-06-03"
+    "start": "2026-12-03",
+    "end": "2027-06-04"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -1444,6 +1444,25 @@
       "period": "Instant exact de la phase, affiché en heure française.",
       "material": "Œil nu / télescope selon objectif",
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
+      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
+      }
+    },
+    {
+      "id": "auto-moon-nouvelle-202706041940",
+      "date": "2027-06-04",
+      "utc": "2027-06-04T19:40:00.000Z",
+      "precision": "minute",
+      "kind": "nouvelle",
+      "title": "Nouvelle Lune",
+      "type": "lune",
+      "priority": "majeur",
+      "visibility": "visible",
+      "period": "Instant exact de la phase, affiché en heure française.",
+      "material": "Œil nu / télescope selon objectif",
+      "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
         "name": "US Naval Observatory — API officielle",
