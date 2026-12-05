@@ -1,3 +1,4 @@
+
 /** Agenda Astro · Bulletin Discord visuel V3 (Components V2).
  * Structure : événement du jour (ambre), rendez-vous (bleu), phases lunaires
  * (violet), météo sur 3 jours (turquoise) et lien agenda.
@@ -46,6 +47,7 @@ export function selectEvents(events,now){
     majorEvents:sorted(relevant.filter(e=>e.date>days3&&e.priority==='majeur'&&e.type!=='lune')),
     laterMoonPhases:sorted(relevant.filter(e=>e.date>days3&&e.type==='lune'))};
 }
+
 export function eventLine(e,{showDate=true}={}){
   const d=dateShort.format(new Date(`${e.date}T12:00:00Z`));
   const instant=e.utc&&e.precision!=='date'&&Number.isFinite(Date.parse(e.utc))
@@ -86,6 +88,7 @@ function pictogramme(label){
   if(label==='Défavorables')return '🔴';
   return '⚪';
 }
+
 export function conditionsEvenement(e,weather){
   if(!e||e.type==='lune'||e.type==='saison')return null;
   const selected=requestedPeriods(e);
@@ -105,10 +108,12 @@ export function conditionsEvenement(e,weather){
   return {available:true,label,score,clouds:Math.round(clouds),wind:Math.round(wind),period:selected.label,
     text:`${label} · indice ${score}/100 · nuages ${Math.round(clouds)} % · vent ${Math.round(wind)} km/h · ${selected.label}`};
 }
+
 function focusEvent(todayEvents){
   return sorted(todayEvents).sort((a,b)=>(a.type==='lune'?1:0)-(b.type==='lune'?1:0)
     ||(priorityWeight[a.priority]??9)-(priorityWeight[b.priority]??9))[0]||null;
 }
+
 function focusCard(e,today,weather){
   const title=`✨ **À OBSERVER AUJOURD'HUI**\n## ${safe(e.title,130)}`;
   const details=[];
@@ -125,6 +130,7 @@ function focusCard(e,today,weather){
     :`${pictogramme(c.label)} **Météo : ${c.label}** · ${c.score}/100\n☁️ Nuages ${c.clouds} % · Vent ${c.wind} km/h · ${c.period}`;
   return CARD(color.ambre,TXT(title),TXT(details.join('\n')),SEP(),TXT(meteoText));
 }
+
 // Bloc systématique du matin : ce que la personne peut préparer pour
 // la soirée du jour et la nuit suivante, même sans événement catalogué.
 function tonightCard(selection,weather){
@@ -153,12 +159,14 @@ function tonightCard(selection,weather){
   }
   return CARD(color.ambre,TXT(lines.join('\n')));
 }
+
 function linesOf(events,limit,{showDate=true}={}){
   const shown=events.slice(0,limit);
   const lines=shown.map(e=>eventLine(e,{showDate}));
   if(events.length>shown.length)lines.push(`… et ${events.length-shown.length} autre(s) événement(s) dans l'agenda.`);
   return lines.join('\n');
 }
+
 function nextEventsCard(selection,focus,weather){
   const {today,tomorrow,todayEvents,tomorrowEvents,laterEvents,majorEvents}=selection;
   const other=todayEvents.filter(e=>e.id!==focus?.id);
@@ -175,6 +183,7 @@ function nextEventsCard(selection,focus,weather){
   blocks.push('_Les événements annoncés invisibles depuis Les Herbiers sont exclus. Les instants astronomiques ne sont pas nécessairement des heures d’observation._');
   return CARD(color.bleu,TXT(blocks.join('\n\n').slice(0,1150)));
 }
+
 function moonCard(events,today){
   // Les quatre prochaines phases, même si l'une est également signalée
   // comme événement du jour. Il n'y a aucun doublon dans le bloc « aujourd'hui ».
@@ -183,6 +192,7 @@ function moonCard(events,today){
     :'Aucune phase lunaire disponible dans le catalogue pour les prochaines dates.';
   return CARD(color.violet,TXT(`🌙 **PROCHAINES PHASES LUNAIRES**\n${content.slice(0,600)}`));
 }
+
 function scoreClass(score){
   if(!Number.isFinite(score))return {name:'Indisponibles',dot:'⚪'};
   if(score>=85)return {name:'Excellentes',dot:'🟢'};
@@ -190,11 +200,13 @@ function scoreClass(score){
   if(score>=50)return {name:'Moyennes',dot:'🟠'};
   return {name:'Défavorables',dot:'🔴'};
 }
+
 function meteoDetail(day){
   const summary=(day.periods||[]).map(p=>p.available?
     `**${safe(p.label,30)} :** ${meteo.weatherText(p)}`:`**${safe(p.label,30)} :** prévision indisponible`).join('\n');
   return `**${meteo.dayLabel(day.date)}**\n${summary}`;
 }
+
 function weatherCard(weather){
   const days=(weather?.days||[]).slice(0,3);
   const ranking=skyScore.rankDays(days);
@@ -213,10 +225,10 @@ function weatherCard(weather){
   return CARD(color.turquoise,
     TXT(`🌤️ **MÉTÉO D'OBSERVATION · 3 JOURS**\n${three}`),
     TXT(bestText),SEP(),
-    TXT(`**DÉTAIL DES PRÉVISIONS**\n${detail.slice(0,1550)}`),
     TXT('_Indice indicatif : nuages, gêne lunaire approximative, vent et humidité. Nuit suivante = 00–06 h le lendemain. Pas de mesure du seeing ou de la transparence._')
   );
 }
+
 function textParts(components){
   const result=[];
   for(const comp of components){
@@ -225,6 +237,7 @@ function textParts(components){
   }
   return result;
 }
+
 function limitV2Text(components){
   const texts=textParts(components);
   const total=texts.reduce((n,c)=>n+c.content.length,0);
@@ -249,6 +262,7 @@ function limitV2Text(components){
   }
   if(texts.reduce((n,c)=>n+c.content.length,0)>4000)throw Error('Bulletin Discord : limite de texte Components V2 dépassée.');
 }
+
 export function makeMessage(events,now,weather=null){
   const selection=selectEvents(events,now);
   const {today,todayEvents}=selection;
@@ -266,6 +280,7 @@ export function makeMessage(events,now,weather=null){
   limitV2Text(components);
   return {username:'Agenda Astro · Village du Ciel',flags:32768,components,allowed_mentions:{parse:[]}};
 }
+
 export function generatedIsUsable(json,now){return Boolean(json&&freshness(json,now).ok);}
 
 // Repli compatible : si Discord refuse les Components V2 (400), reconstituer
@@ -282,6 +297,7 @@ function legacyFallback(payload){
     content:[main[0]?.content||'🔭 Bulletin astronomique',main.at(-1)?.content||''].join('\n\n').slice(0,2000),
     embeds,allowed_mentions:{parse:[]}};
 }
+
 export async function sendToDiscord(webhook,payload,fetcher=fetch){
   if(!/^https:\/\/(discord\.com|discordapp\.com)\/api\/webhooks\/\d+\/[^\s/?#]+$/.test(webhook))
     throw Error('Webhook Discord invalide. Configurer DISCORD_WEBHOOK_URL.');
