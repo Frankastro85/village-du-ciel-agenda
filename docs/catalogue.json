@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-09T00:21:17.681Z",
+  "generatedAt": "2026-12-10T04:39:23.447Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-09",
-    "end": "2027-06-10"
+    "start": "2026-12-10",
+    "end": "2027-06-11"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -22,25 +22,6 @@
   },
   "warnings": [],
   "events": [
-    {
-      "id": "auto-moon-nouvelle-202612090052",
-      "date": "2026-12-09",
-      "utc": "2026-12-09T00:52:00.000Z",
-      "precision": "minute",
-      "kind": "nouvelle",
-      "title": "Nouvelle Lune",
-      "type": "lune",
-      "priority": "majeur",
-      "visibility": "visible",
-      "period": "Instant exact de la phase, affiché en heure française.",
-      "material": "Œil nu / télescope selon objectif",
-      "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
-      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
-      "source": {
-        "name": "US Naval Observatory — API officielle",
-        "url": "https://aa.usno.navy.mil/data/api"
-      }
-    },
     {
       "id": "auto-essaim-2026-12-14-gminides",
       "date": "2026-12-14",
@@ -1505,6 +1486,63 @@
         "bestNightMinAlt": 16,
         "bestNightNextDay": true,
         "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
+      }
+    },
+    {
+      "id": "auto-moon-Mars-202706101934",
+      "date": "2027-06-10",
+      "utc": "2027-06-10T19:34:03.388Z",
+      "precision": "minute",
+      "kind": "lune-mars",
+      "source": {
+        "name": "Astronomy Engine — calcul d’éphémérides",
+        "url": "https://github.com/cosinekitty/astronomy"
+      },
+      "title": "Rapprochement Lune – Mars",
+      "type": "conjonction",
+      "priority": "interessant",
+      "visibility": "variable",
+      "period": "Autour de la date : chercher une fenêtre nocturne avec horizon dégagé.",
+      "material": "Œil nu / jumelles, selon la planète",
+      "description": "La Lune passe à environ 3,5° de Mars dans le ciel (séparation géocentrique minimale). L’instant exact n’est pas nécessairement observable depuis Les Herbiers.",
+      "advice": "Vérifier la hauteur des objets, la météo et leur distance au Soleil ; ne jamais pointer d’instrument vers le Soleil.",
+      "observation": {
+        "atInstant": [
+          {
+            "label": "Mars",
+            "altitude": 44.6,
+            "azimuth": 220.5
+          },
+          {
+            "label": "Lune",
+            "altitude": 40.3,
+            "azimuth": 220.5
+          }
+        ],
+        "daylightAtInstant": true,
+        "bestNightUTC": "2027-06-10T22:00:00.000Z",
+        "bestNightMinAlt": 19.3,
+        "bestNightNextDay": true,
+        "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
+      }
+    },
+    {
+      "id": "auto-moon-premier-202706111056",
+      "date": "2027-06-11",
+      "utc": "2027-06-11T10:56:00.000Z",
+      "precision": "minute",
+      "kind": "premier",
+      "title": "Premier quartier",
+      "type": "lune",
+      "priority": "interessant",
+      "visibility": "visible",
+      "period": "Instant exact de la phase, affiché en heure française.",
+      "material": "Œil nu / télescope selon objectif",
+      "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
+      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     }
   ]
