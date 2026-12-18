@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-17T11:13:55.094Z",
+  "generatedAt": "2026-12-18T10:46:19.967Z",
   "periodDays": 7,
-  "source": "CelesTrak",
+  "source": "Cache orbital ISS (CelesTrak SupGP ISS)",
   "reference": {
     "name": "Les Herbiers (85) · point de référence indicatif (mairie)",
     "lat": 46.8691,
