@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-17T08:37:21.923Z",
+  "generatedAt": "2026-12-18T08:29:55.779Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-17",
-    "end": "2027-06-18"
+    "start": "2026-12-18",
+    "end": "2027-06-19"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -22,25 +22,6 @@
   },
   "warnings": [],
   "events": [
-    {
-      "id": "auto-moon-premier-202612170542",
-      "date": "2026-12-17",
-      "utc": "2026-12-17T05:42:00.000Z",
-      "precision": "minute",
-      "kind": "premier",
-      "title": "Premier quartier",
-      "type": "lune",
-      "priority": "interessant",
-      "visibility": "visible",
-      "period": "Instant exact de la phase, affiché en heure française.",
-      "material": "Œil nu / télescope selon objectif",
-      "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
-      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
-      "source": {
-        "name": "US Naval Observatory — API officielle",
-        "url": "https://aa.usno.navy.mil/data/api"
-      }
-    },
     {
       "id": "auto-season-solstice-hiver-202612212050",
       "date": "2026-12-21",
@@ -177,7 +158,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.407Z",
+      "utc": "2027-01-03T17:56:03.410Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
@@ -1520,6 +1501,25 @@
       "period": "Instant exact de la phase, affiché en heure française.",
       "material": "Œil nu / télescope selon objectif",
       "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
+      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
+      }
+    },
+    {
+      "id": "auto-moon-pleine-202706190044",
+      "date": "2027-06-19",
+      "utc": "2027-06-19T00:44:00.000Z",
+      "precision": "minute",
+      "kind": "pleine",
+      "title": "Pleine Lune",
+      "type": "lune",
+      "priority": "majeur",
+      "visibility": "visible",
+      "period": "Instant exact de la phase, affiché en heure française.",
+      "material": "Œil nu / télescope selon objectif",
+      "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
         "name": "US Naval Observatory — API officielle",
