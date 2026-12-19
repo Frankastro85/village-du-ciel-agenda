@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-18T08:29:55.779Z",
+  "generatedAt": "2026-12-19T08:09:15.100Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-18",
-    "end": "2027-06-19"
+    "start": "2026-12-19",
+    "end": "2027-06-20"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
