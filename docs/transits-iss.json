@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-19T10:16:51.220Z",
+  "generatedAt": "2026-12-20T10:22:24.507Z",
   "periodDays": 7,
   "source": "CelesTrak",
   "reference": {
@@ -13,22 +13,22 @@
   },
   "events": [
     {
-      "id": "iss-moon-2026-12-26T07-16-19-493Z",
+      "id": "iss-moon-2026-12-26T07-16-19-437Z",
       "kind": "moon",
-      "timeUtc": "2026-12-26T07:16:19.493Z",
-      "centerTimeUtc": "2026-12-26T07:16:19.493Z",
+      "timeUtc": "2026-12-26T07:16:19.437Z",
+      "centerTimeUtc": "2026-12-26T07:16:19.437Z",
       "siteVisible": false,
       "center": {
-        "lat": 46.730968,
-        "lon": -1.12444
+        "lat": 46.731679,
+        "lon": -1.12381
       },
-      "centerDistanceKm": 17.53,
-      "bandDistanceKm": 11.5,
+      "centerDistanceKm": 17.44,
+      "bandDistanceKm": 11.41,
       "widthKm": 12.06,
       "durationSec": 1.703,
       "altitudeDeg": 24.5,
-      "orbitEpoch": "2026-12-18T19:17:20.899Z",
-      "orbitAgeHours": 180,
+      "orbitEpoch": "2026-12-19T18:30:02.689Z",
+      "orbitAgeHours": 157,
       "confidence": "a-reverifier",
       "status": "possible"
     }
