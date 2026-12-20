@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-19T08:09:15.100Z",
+  "generatedAt": "2026-12-20T08:27:11.535Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-19",
-    "end": "2027-06-20"
+    "start": "2026-12-20",
+    "end": "2027-06-21"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -158,7 +158,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.410Z",
+      "utc": "2027-01-03T17:56:03.407Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
@@ -1521,6 +1521,25 @@
       "material": "Œil nu / télescope selon objectif",
       "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
       "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
+      }
+    },
+    {
+      "id": "auto-season-solstice-ete-202706211411",
+      "date": "2027-06-21",
+      "utc": "2027-06-21T14:11:00.000Z",
+      "precision": "minute",
+      "kind": "solstice-ete",
+      "title": "Solstice d’été",
+      "type": "saison",
+      "priority": "interessant",
+      "visibility": "visible",
+      "period": "Instant astronomique, heure française.",
+      "material": "Aucun matériel requis",
+      "description": "Repère saisonnier précis : changement astronomique de saison dans l’hémisphère Nord.",
+      "advice": "Observer l’évolution des heures de lever et de coucher du Soleil.",
       "source": {
         "name": "US Naval Observatory — API officielle",
         "url": "https://aa.usno.navy.mil/data/api"
