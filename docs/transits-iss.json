@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-23T11:47:08.735Z",
+  "generatedAt": "2026-12-24T11:54:30.026Z",
   "periodDays": 7,
   "source": "CelesTrak",
   "reference": {
@@ -13,42 +13,42 @@
   },
   "events": [
     {
-      "id": "iss-moon-2026-12-26T07-16-14-942Z",
+      "id": "iss-moon-2026-12-26T07-16-16-014Z",
       "kind": "moon",
-      "timeUtc": "2026-12-26T07:16:14.942Z",
-      "centerTimeUtc": "2026-12-26T07:16:14.942Z",
+      "timeUtc": "2026-12-26T07:16:16.014Z",
+      "centerTimeUtc": "2026-12-26T07:16:16.014Z",
       "siteVisible": false,
       "center": {
-        "lat": 46.739247,
-        "lon": -1.117691
+        "lat": 46.739066,
+        "lon": -1.117828
       },
-      "centerDistanceKm": 16.47,
-      "bandDistanceKm": 10.45,
+      "centerDistanceKm": 16.5,
+      "bandDistanceKm": 10.47,
       "widthKm": 12.04,
       "durationSec": 1.703,
       "altitudeDeg": 24.5,
-      "orbitEpoch": "2026-12-22T17:40:55.742Z",
-      "orbitAgeHours": 86,
-      "confidence": "a-reverifier",
+      "orbitEpoch": "2026-12-23T23:04:57.873Z",
+      "orbitAgeHours": 56,
+      "confidence": "provisoire",
       "status": "possible"
     },
     {
-      "id": "iss-moon-2026-12-30T05-41-30-818Z",
+      "id": "iss-moon-2026-12-30T05-41-34-788Z",
       "kind": "moon",
-      "timeUtc": "2026-12-30T05:41:30.818Z",
-      "centerTimeUtc": "2026-12-30T05:41:30.818Z",
+      "timeUtc": "2026-12-30T05:41:34.788Z",
+      "centerTimeUtc": "2026-12-30T05:41:34.788Z",
       "siteVisible": false,
       "center": {
-        "lat": 47.069725,
-        "lon": -0.796914
+        "lat": 47.065953,
+        "lon": -0.800839
       },
-      "centerDistanceKm": 27.71,
-      "bandDistanceKm": 23.37,
+      "centerDistanceKm": 27.19,
+      "bandDistanceKm": 22.86,
       "widthKm": 8.68,
       "durationSec": 0.863,
       "altitudeDeg": 38.3,
-      "orbitEpoch": "2026-12-22T17:40:55.742Z",
-      "orbitAgeHours": 180,
+      "orbitEpoch": "2026-12-23T23:04:57.873Z",
+      "orbitAgeHours": 151,
       "confidence": "a-reverifier",
       "status": "possible"
     }
