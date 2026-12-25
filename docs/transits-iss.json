@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-24T11:54:30.026Z",
+  "generatedAt": "2026-12-25T11:45:27.319Z",
   "periodDays": 7,
   "source": "CelesTrak",
   "reference": {
@@ -13,42 +13,42 @@
   },
   "events": [
     {
-      "id": "iss-moon-2026-12-26T07-16-16-014Z",
+      "id": "iss-moon-2026-12-26T07-16-15-465Z",
       "kind": "moon",
-      "timeUtc": "2026-12-26T07:16:16.014Z",
-      "centerTimeUtc": "2026-12-26T07:16:16.014Z",
+      "timeUtc": "2026-12-26T07:16:15.465Z",
+      "centerTimeUtc": "2026-12-26T07:16:15.465Z",
       "siteVisible": false,
       "center": {
-        "lat": 46.739066,
-        "lon": -1.117828
+        "lat": 46.739927,
+        "lon": -1.117093
       },
-      "centerDistanceKm": 16.5,
-      "bandDistanceKm": 10.47,
+      "centerDistanceKm": 16.39,
+      "bandDistanceKm": 10.36,
       "widthKm": 12.04,
       "durationSec": 1.703,
       "altitudeDeg": 24.5,
-      "orbitEpoch": "2026-12-23T23:04:57.873Z",
-      "orbitAgeHours": 56,
+      "orbitEpoch": "2026-12-24T17:39:05.014Z",
+      "orbitAgeHours": 38,
       "confidence": "provisoire",
       "status": "possible"
     },
     {
-      "id": "iss-moon-2026-12-30T05-41-34-788Z",
+      "id": "iss-moon-2026-12-30T05-41-30-962Z",
       "kind": "moon",
-      "timeUtc": "2026-12-30T05:41:34.788Z",
-      "centerTimeUtc": "2026-12-30T05:41:34.788Z",
+      "timeUtc": "2026-12-30T05:41:30.962Z",
+      "centerTimeUtc": "2026-12-30T05:41:30.962Z",
       "siteVisible": false,
       "center": {
-        "lat": 47.065953,
-        "lon": -0.800839
+        "lat": 47.070988,
+        "lon": -0.795547
       },
-      "centerDistanceKm": 27.19,
-      "bandDistanceKm": 22.86,
+      "centerDistanceKm": 27.88,
+      "bandDistanceKm": 23.54,
       "widthKm": 8.68,
       "durationSec": 0.863,
       "altitudeDeg": 38.3,
-      "orbitEpoch": "2026-12-23T23:04:57.873Z",
-      "orbitAgeHours": 151,
+      "orbitEpoch": "2026-12-24T17:39:05.014Z",
+      "orbitAgeHours": 132,
       "confidence": "a-reverifier",
       "status": "possible"
     }
