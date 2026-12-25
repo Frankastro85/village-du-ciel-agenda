@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-24T09:00:21.804Z",
+  "generatedAt": "2026-12-25T09:13:35.873Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-24",
-    "end": "2027-06-25"
+    "start": "2026-12-25",
+    "end": "2027-06-26"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -22,25 +22,6 @@
   },
   "warnings": [],
   "events": [
-    {
-      "id": "auto-moon-pleine-202612240128",
-      "date": "2026-12-24",
-      "utc": "2026-12-24T01:28:00.000Z",
-      "precision": "minute",
-      "kind": "pleine",
-      "title": "Pleine Lune",
-      "type": "lune",
-      "priority": "majeur",
-      "visibility": "visible",
-      "period": "Instant exact de la phase, affiché en heure française.",
-      "material": "Œil nu / télescope selon objectif",
-      "description": "Pleine Lune : observation lunaire et photographie, ciel profond moins favorable.",
-      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
-      "source": {
-        "name": "US Naval Observatory — API officielle",
-        "url": "https://aa.usno.navy.mil/data/api"
-      }
-    },
     {
       "id": "auto-moon-Jupiter-202612271626",
       "date": "2026-12-27",
@@ -120,7 +101,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.405Z",
+      "utc": "2027-01-03T17:56:03.410Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
