@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-25T09:13:35.873Z",
+  "generatedAt": "2026-12-26T08:49:18.175Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-25",
-    "end": "2027-06-26"
+    "start": "2026-12-26",
+    "end": "2027-06-27"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -1483,6 +1483,25 @@
       "material": "Aucun matériel requis",
       "description": "Repère saisonnier précis : changement astronomique de saison dans l’hémisphère Nord.",
       "advice": "Observer l’évolution des heures de lever et de coucher du Soleil.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
+      }
+    },
+    {
+      "id": "auto-moon-dernier-202706270454",
+      "date": "2027-06-27",
+      "utc": "2027-06-27T04:54:00.000Z",
+      "precision": "minute",
+      "kind": "dernier",
+      "title": "Dernier quartier",
+      "type": "lune",
+      "priority": "interessant",
+      "visibility": "visible",
+      "period": "Instant exact de la phase, affiché en heure française.",
+      "material": "Œil nu / télescope selon objectif",
+      "description": "Phase principale du cycle lunaire ; visibilité à adapter à l’heure locale.",
+      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
       "source": {
         "name": "US Naval Observatory — API officielle",
         "url": "https://aa.usno.navy.mil/data/api"
