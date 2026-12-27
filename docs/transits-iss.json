@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "status": "ok",
-  "generatedAt": "2026-12-26T11:14:43.674Z",
+  "generatedAt": "2026-12-27T11:25:10.453Z",
   "periodDays": 7,
-  "source": "CelesTrak",
+  "source": "WhereTheISS.at",
   "reference": {
     "name": "Les Herbiers (85) · point de référence indicatif (mairie)",
     "lat": 46.8691,
@@ -13,22 +13,22 @@
   },
   "events": [
     {
-      "id": "iss-moon-2026-12-30T05-41-30-899Z",
+      "id": "iss-moon-2026-12-30T05-41-31-763Z",
       "kind": "moon",
-      "timeUtc": "2026-12-30T05:41:30.899Z",
-      "centerTimeUtc": "2026-12-30T05:41:30.899Z",
+      "timeUtc": "2026-12-30T05:41:31.763Z",
+      "centerTimeUtc": "2026-12-30T05:41:31.763Z",
       "siteVisible": false,
       "center": {
-        "lat": 47.071756,
-        "lon": -0.794711
+        "lat": 47.071419,
+        "lon": -0.795058
       },
-      "centerDistanceKm": 27.99,
-      "bandDistanceKm": 23.65,
+      "centerDistanceKm": 27.94,
+      "bandDistanceKm": 23.61,
       "widthKm": 8.68,
       "durationSec": 0.863,
       "altitudeDeg": 38.3,
-      "orbitEpoch": "2026-12-25T16:51:43.133Z",
-      "orbitAgeHours": 109,
+      "orbitEpoch": "2026-12-26T16:04:20.616Z",
+      "orbitAgeHours": 86,
       "confidence": "a-reverifier",
       "status": "possible"
     }
