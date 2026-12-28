@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-27T09:01:24.773Z",
+  "generatedAt": "2026-12-28T09:58:35.423Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-27",
-    "end": "2027-06-28"
+    "start": "2026-12-28",
+    "end": "2027-06-29"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -22,44 +22,6 @@
   },
   "warnings": [],
   "events": [
-    {
-      "id": "auto-moon-Jupiter-202612271626",
-      "date": "2026-12-27",
-      "utc": "2026-12-27T16:26:02.264Z",
-      "precision": "minute",
-      "kind": "lune-jupiter",
-      "source": {
-        "name": "Astronomy Engine — calcul d’éphémérides",
-        "url": "https://github.com/cosinekitty/astronomy"
-      },
-      "title": "Rapprochement Lune – Jupiter",
-      "type": "conjonction",
-      "priority": "interessant",
-      "visibility": "variable",
-      "period": "Autour de la date : chercher une fenêtre nocturne avec horizon dégagé.",
-      "material": "Œil nu / jumelles, selon la planète",
-      "description": "La Lune passe à environ 1,4° de Jupiter dans le ciel (séparation géocentrique minimale). L’instant exact n’est pas nécessairement observable depuis Les Herbiers.",
-      "advice": "Vérifier la hauteur des objets, la météo et leur distance au Soleil ; ne jamais pointer d’instrument vers le Soleil.",
-      "observation": {
-        "atInstant": [
-          {
-            "label": "Jupiter",
-            "altitude": -28.2,
-            "azimuth": 13.8
-          },
-          {
-            "label": "Lune",
-            "altitude": -30.2,
-            "azimuth": 14.7
-          }
-        ],
-        "daylightAtInstant": true,
-        "bestNightUTC": "2026-12-28T04:00:00.000Z",
-        "bestNightMinAlt": 51.8,
-        "bestNightNextDay": true,
-        "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
-      }
-    },
     {
       "id": "auto-moon-dernier-202612301859",
       "date": "2026-12-30",
@@ -101,7 +63,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.408Z",
+      "utc": "2027-01-03T17:56:03.410Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
