@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-22T16:06:54.215Z",
+  "generatedAt": "2026-12-29T16:45:16.184Z",
   "period": {
-    "start": "2026-12-22",
-    "end": "2027-12-22"
+    "start": "2026-12-29",
+    "end": "2027-12-29"
   },
   "rules": {
     "comets": "magnitude estimée strictement inférieure à 10",
@@ -12,13 +12,6 @@
   },
   "notice": "Candidats de veille du club ; visibilité locale et éphémérides à vérifier avant annonce. Aucun ajout automatique au calendrier, panneau de voyages ou Discord.",
   "sources": [
-    {
-      "source": "COBS",
-      "date": "2026-12-22",
-      "ok": true,
-      "sites": 5,
-      "threshold": "magnitude < 10"
-    },
     {
       "source": "COBS",
       "date": "2026-12-29",
@@ -41,6 +34,13 @@
       "threshold": "magnitude < 10"
     },
     {
+      "source": "COBS",
+      "date": "2027-01-19",
+      "ok": true,
+      "sites": 5,
+      "threshold": "magnitude < 10"
+    },
+    {
       "source": "TheSkyLive",
       "year": 2026,
       "ok": false
@@ -49,22 +49,26 @@
       "source": "TheSkyLive",
       "year": 2027,
       "ok": true,
-      "major": 27
+      "major": 30
     }
   ],
   "diagnostics": [
     "TheSkyLive 2026: HTTP 403"
   ],
   "counts": {
-    "candidateCount": 29,
-    "detectedThisRun": 29,
-    "newDetected": 0,
+    "candidateCount": 32,
+    "detectedThisRun": 31,
+    "newDetected": 3,
     "cometCount": 2,
-    "majorOccultationCount": 27,
+    "majorOccultationCount": 30,
     "sourceSuccess": 5,
     "sourceFailed": 1
   },
-  "newIds": [],
+  "newIds": [
+    "occultation-2027-12-25-antares",
+    "occultation-2027-12-28-mercury",
+    "occultation-2027-12-29-mars"
+  ],
   "candidates": [
     {
       "id": "occultation-2027-01-04-antares",
@@ -85,7 +89,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-01-08-mercury",
@@ -106,31 +110,7 @@
         "magnitude": -1.2
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
-    },
-    {
-      "id": "comete-c2c238b8e0a35ac5",
-      "type": "comete",
-      "title": "Comète 2P/Encke",
-      "observedDate": "2027-01-12",
-      "source": "COBS · Comet Planner",
-      "sourceUrl": "https://cobs.si/",
-      "priority": "haute",
-      "summary": "Magnitude estimée 5.70 (< 10), hauteur indicative 28° à Les Herbiers.",
-      "why": "Présente dans les prévisions pour Les Herbiers ; vérifier météo et éphémérides.",
-      "destinationHint": "Veille du club — aucun déplacement recommandé automatiquement",
-      "nextStep": "Confirmer la magnitude sur des observations récentes et les horaires depuis Les Herbiers.",
-      "validation": "unverified",
-      "sourceData": {
-        "designation": "0002P",
-        "magnitude": 5.7,
-        "bestTime": "2027-01-12 19:28",
-        "siteId": "vendee",
-        "vendeeInPlanner": true,
-        "sourceMethod": 0
-      },
-      "firstSeen": "2026-12-08",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-01-19-elnath",
@@ -151,7 +131,7 @@
         "magnitude": 1.7
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-01-31-antares",
@@ -172,7 +152,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-02-08-mercury",
@@ -193,7 +173,7 @@
         "magnitude": 0.2
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-02-16-elnath",
@@ -214,7 +194,7 @@
         "magnitude": 1.7
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-02-20-jupiter",
@@ -235,7 +215,7 @@
         "magnitude": -2.6
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-02-28-antares",
@@ -256,7 +236,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-03-06-mercury",
@@ -277,7 +257,7 @@
         "magnitude": 0.6
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-03-15-elnath",
@@ -298,7 +278,7 @@
         "magnitude": 1.7
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-03-19-jupiter",
@@ -319,7 +299,7 @@
         "magnitude": -2.4
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-03-27-antares",
@@ -340,7 +320,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-04-11-elnath",
@@ -361,7 +341,7 @@
         "magnitude": 1.7
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-04-15-jupiter",
@@ -382,7 +362,7 @@
         "magnitude": -2.2
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-04-24-antares",
@@ -403,7 +383,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-05-12-jupiter",
@@ -424,7 +404,7 @@
         "magnitude": -2
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-05-21-antares",
@@ -445,7 +425,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-06-17-antares",
@@ -466,7 +446,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-07-14-antares",
@@ -487,7 +467,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-08-01-mercury",
@@ -508,7 +488,7 @@
         "magnitude": -1.4
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-08-02-venus",
@@ -529,7 +509,7 @@
         "magnitude": -3.9
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-08-11-antares",
@@ -550,7 +530,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-09-07-antares",
@@ -571,7 +551,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-10-04-antares",
@@ -592,7 +572,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-11-01-antares",
@@ -613,7 +593,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-11-09",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-11-28-antares",
@@ -634,7 +614,7 @@
         "magnitude": 1.1
       },
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "occultation-2027-11-30-venus",
@@ -655,7 +635,70 @@
         "magnitude": -3.9
       },
       "firstSeen": "2026-12-02",
-      "lastSeen": "2026-12-22"
+      "lastSeen": "2026-12-29"
+    },
+    {
+      "id": "occultation-2027-12-25-antares",
+      "type": "occultation",
+      "title": "Occultation lunaire : antares",
+      "observedDate": "2027-12-25",
+      "source": "TheSkyLive · catalogue mondial",
+      "sourceUrl": "https://theskylive.com/lunar-occultations/2027-12-25-antares",
+      "priority": "haute",
+      "summary": "Occultation d'une étoile remarquable le 2027-12-25. Visibilité depuis la Vendée à vérifier.",
+      "why": "La présence dans un catalogue mondial ne prouve pas la visibilité depuis Les Herbiers.",
+      "destinationHint": "Veille du club — pas de proposition de voyage",
+      "nextStep": "Contrôler la carte de visibilité, les heures locales et les conditions d’observation.",
+      "validation": "unverified",
+      "sourceData": {
+        "slug": "2027-12-25-antares",
+        "importance": "majeure",
+        "magnitude": 1.1
+      },
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    {
+      "id": "occultation-2027-12-28-mercury",
+      "type": "occultation",
+      "title": "Occultation lunaire : mercury",
+      "observedDate": "2027-12-28",
+      "source": "TheSkyLive · catalogue mondial",
+      "sourceUrl": "https://theskylive.com/lunar-occultations/2027-12-28-mercury",
+      "priority": "haute",
+      "summary": "Occultation d'une planète brillante le 2027-12-28. Visibilité depuis la Vendée à vérifier.",
+      "why": "La présence dans un catalogue mondial ne prouve pas la visibilité depuis Les Herbiers.",
+      "destinationHint": "Veille du club — pas de proposition de voyage",
+      "nextStep": "Contrôler la carte de visibilité, les heures locales et les conditions d’observation.",
+      "validation": "unverified",
+      "sourceData": {
+        "slug": "2027-12-28-mercury",
+        "importance": "majeure",
+        "magnitude": -0.9
+      },
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
+    },
+    {
+      "id": "occultation-2027-12-29-mars",
+      "type": "occultation",
+      "title": "Occultation lunaire : mars",
+      "observedDate": "2027-12-29",
+      "source": "TheSkyLive · catalogue mondial",
+      "sourceUrl": "https://theskylive.com/lunar-occultations/2027-12-29-mars",
+      "priority": "haute",
+      "summary": "Occultation d'une planète brillante le 2027-12-29. Visibilité depuis la Vendée à vérifier.",
+      "why": "La présence dans un catalogue mondial ne prouve pas la visibilité depuis Les Herbiers.",
+      "destinationHint": "Veille du club — pas de proposition de voyage",
+      "nextStep": "Contrôler la carte de visibilité, les heures locales et les conditions d’observation.",
+      "validation": "unverified",
+      "sourceData": {
+        "slug": "2027-12-29-mars",
+        "importance": "majeure",
+        "magnitude": 1.2
+      },
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29"
     },
     {
       "id": "comete-04e4089d4b2d0f9e",
@@ -680,6 +723,30 @@
       },
       "firstSeen": "2026-12-08",
       "lastSeen": "2026-12-22"
+    },
+    {
+      "id": "comete-c2c238b8e0a35ac5",
+      "type": "comete",
+      "title": "Comète 2P/Encke",
+      "observedDate": "2027-01-19",
+      "source": "COBS · Comet Planner",
+      "sourceUrl": "https://cobs.si/",
+      "priority": "modérée",
+      "summary": "Magnitude estimée 9.70 (< 10), hauteur indicative 20° à Les Herbiers.",
+      "why": "Présente dans les prévisions pour Les Herbiers ; vérifier météo et éphémérides.",
+      "destinationHint": "Veille du club — aucun déplacement recommandé automatiquement",
+      "nextStep": "Confirmer la magnitude sur des observations récentes et les horaires depuis Les Herbiers.",
+      "validation": "unverified",
+      "sourceData": {
+        "designation": "0002P",
+        "magnitude": 9.7,
+        "bestTime": "2027-01-19 19:36",
+        "siteId": "vendee",
+        "vendeeInPlanner": true,
+        "sourceMethod": 0
+      },
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-29"
     }
   ]
 }
