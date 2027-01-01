@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2026-12-31T09:38:02.776Z",
+  "generatedAt": "2027-01-01T09:56:17.586Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2026-12-31",
-    "end": "2027-07-02"
+    "start": "2027-01-01",
+    "end": "2027-07-03"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -44,7 +44,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.408Z",
+      "utc": "2027-01-03T17:56:03.410Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
@@ -1448,6 +1448,44 @@
       "source": {
         "name": "US Naval Observatory — API officielle",
         "url": "https://aa.usno.navy.mil/data/api"
+      }
+    },
+    {
+      "id": "auto-moon-Venus-202707030858",
+      "date": "2027-07-03",
+      "utc": "2027-07-03T08:58:26.687Z",
+      "precision": "minute",
+      "kind": "lune-venus",
+      "source": {
+        "name": "Astronomy Engine — calcul d’éphémérides",
+        "url": "https://github.com/cosinekitty/astronomy"
+      },
+      "title": "Rapprochement Lune – Vénus",
+      "type": "conjonction",
+      "priority": "interessant",
+      "visibility": "difficile",
+      "period": "Autour de la date : chercher une fenêtre nocturne avec horizon dégagé.",
+      "material": "Œil nu / jumelles, selon la planète",
+      "description": "La Lune passe à environ 3,5° de Vénus dans le ciel (séparation géocentrique minimale). L’instant exact n’est pas nécessairement observable depuis Les Herbiers.",
+      "advice": "Vérifier la hauteur des objets, la météo et leur distance au Soleil ; ne jamais pointer d’instrument vers le Soleil.",
+      "observation": {
+        "atInstant": [
+          {
+            "label": "Vénus",
+            "altitude": 53.1,
+            "azimuth": 117.1
+          },
+          {
+            "label": "Lune",
+            "altitude": 54.9,
+            "azimuth": 112.6
+          }
+        ],
+        "daylightAtInstant": true,
+        "bestNightUTC": null,
+        "bestNightMinAlt": null,
+        "bestNightNextDay": false,
+        "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
       }
     }
   ]
