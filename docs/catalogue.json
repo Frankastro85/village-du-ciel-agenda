@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "generatedAt": "2027-01-01T09:56:17.586Z",
+  "generatedAt": "2027-01-02T09:22:03.604Z",
   "location": {
     "name": "Les Herbiers (Vendée, France)",
     "latitude": 46.87,
@@ -8,8 +8,8 @@
     "timezone": "Europe/Paris"
   },
   "period": {
-    "start": "2027-01-01",
-    "end": "2027-07-03"
+    "start": "2027-01-02",
+    "end": "2027-07-04"
   },
   "automationActive": true,
   "engine": "astronomy-engine@2.1.19 + USNO",
@@ -44,7 +44,7 @@
     {
       "id": "auto-elongation-Venus-202701031756",
       "date": "2027-01-03",
-      "utc": "2027-01-03T17:56:03.410Z",
+      "utc": "2027-01-03T17:56:03.407Z",
       "precision": "minute",
       "kind": "elongation-venus",
       "source": {
@@ -1486,6 +1486,25 @@
         "bestNightMinAlt": null,
         "bestNightNextDay": false,
         "note": "Calcul géométrique à 46,87°N / 1,01°O. Le meilleur créneau maximise la hauteur minimale des objets (Soleil < −12°, objets > 10°), hors horizon réel, Lune, météo et turbulence."
+      }
+    },
+    {
+      "id": "auto-moon-nouvelle-202707040302",
+      "date": "2027-07-04",
+      "utc": "2027-07-04T03:02:00.000Z",
+      "precision": "minute",
+      "kind": "nouvelle",
+      "title": "Nouvelle Lune",
+      "type": "lune",
+      "priority": "majeur",
+      "visibility": "visible",
+      "period": "Instant exact de la phase, affiché en heure française.",
+      "material": "Œil nu / télescope selon objectif",
+      "description": "Absence de clair de Lune : période favorable aux objets faibles du ciel profond.",
+      "advice": "Adapter l’observation à la météo, à la hauteur de la Lune et au relief.",
+      "source": {
+        "name": "US Naval Observatory — API officielle",
+        "url": "https://aa.usno.navy.mil/data/api"
       }
     }
   ]
